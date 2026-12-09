@@ -1,1 +1,91 @@
+<body>
 
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Welcome to the Student Portal</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Student Profile</a>
+        <a href="#academics">Academics</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container" id="home">
+        <h2>Welcome</h2>
+        <p>
+            This portal provides student information,
+            academic details, and college updates.
+        </p>
+    </div>
+
+    <div class="container" id="profile">
+        <h2>Student Profile</h2>
+
+        <table>
+            <tr>
+                <th>Details</th>
+                <th>Information</th>
+            </tr>
+
+            <tr>
+                <td>Student Name</td>
+                <td>Bhavana Bhogi</td>
+            </tr>
+
+            <tr>
+                <td>Roll Number</td>
+                <td>12345</td>
+            </tr>
+
+            <tr>
+                <td>Course</td>
+                <td>B.Tech</td>
+            </tr>
+
+            <tr>
+                <td>Year</td>
+                <td>First Year</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="container" id="academics">
+        <h2>Academic Information</h2>
+
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>Python Programming</td>
+                <td>85</td>
+            </tr>
+
+            <tr>
+                <td>Mathematics</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td>88</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Contact Information</h2>
+        <p>Email: student@example.com</p>
+        <p>College: ABC Engineering College</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Student Information Portal</p>
+    </footer>
+
+</body>
+</html>
